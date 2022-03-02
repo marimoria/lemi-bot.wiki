@@ -11,7 +11,7 @@
   <img src="https://github.com/honiism/lemi-bot/blob/assets/assets/Divider.png?raw=true" height="5" width="1000">
 </p>
 
-## 🌷 Lemi-Bot <3
+# 🌷 Lemi-Bot <3
 <img align="right" src="https://github.com/honiism/lemi-bot/blob/assets/assets/Lemi.png?raw=true" height="auto" width="200">
 
 [ ![discord-shield][] ][discord-invite]
