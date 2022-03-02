@@ -28,4 +28,4 @@ Hi! Thank you for considering helping us by contributing to Lemi. Before making 
 - 🥛 Make sure to create your PR into that **same base** branch.
 - 🌷 It's very recommended to check in with Honey about the PR before opening it through the discord tag mentioned above.
 
-> More information can be found here
+> More information can be found on the [Contributing](https://github.com/honiism/lemi-bot/wiki/Contributing) wiki page.
