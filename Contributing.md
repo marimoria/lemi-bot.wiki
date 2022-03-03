@@ -9,7 +9,7 @@
 These are a few rules to follow while making changes to Lemi.
 - 🍙 Follow the code style used all over Lemi.
     - You are more than welcome to suggest improvements to the code style by contacting honiism#8022 on discord.
-    - Here are a few [examples][code-style]!
+    - Here are a few [code style examples][code-style]!
 - 🍰 Follow the [project structure guide][branching-model] and the [class structure guide][class-structure].
 - 🎀 Keep related changes to the same commit and have a clear caption of it.
 
