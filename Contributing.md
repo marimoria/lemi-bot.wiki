@@ -1,4 +1,6 @@
 [branching-model]:https://nvie.com/posts/a-successful-git-branching-model/
+[class-structure]:https://github.com/honiism/lemi-bot/wiki/Contributing#-class-structure-guide
+[a-modifiers-structure]:https://github.com/honiism/lemi-bot/wiki/Contributing#-access-modifiers
 
 # 🌺 Changes Guidelines
 <img align="right" src="https://github.com/honiism/lemi-bot/blob/assets/assets/LemiSleep.png" height="auto" width="200">
@@ -7,7 +9,7 @@ These are a few rules to follow while making changes to Lemi.
 - 🍙 Follow the code style used all over Lemi.
     - You are more than welcome to suggest improvements to the code style by contacting honiism#8022 on discord.
     - Here are a few examples!
-- 🍰 Follow the [project structure guide][branching-model] and the class structure guide.
+- 🍰 Follow the [project structure guide][branching-model] and the [class structure guide][class-structure].
 - 🎀 Keep related changes to the same commit and have a clear caption of it.
 
 ## 🌊 Class structure guide
@@ -36,10 +38,10 @@ In addition,
 Here are a few rules to declare methods:
 1. Methods with the `@Override` tag should be declared first.
 2. Methods should be declared below constructors and any static/instance variables.
-3. Methods should also follow the access modifiers structure.
+3. Methods should also follow the [access modifiers][a-modifiers-structure] structure.
 
 ### 🍥 Nested classes
-Even if the nested class is static, it should always be declared at the very bottom of your class. But it is still required to follow the access modifiers structure here too.
+Even if the nested class is static, it should always be declared at the very bottom of your class. But it is still required to follow the [access modifiers][a-modifiers-structure] structure here too.
 
 ### 🍞 Copyright headers
 Every single file in Lemi has a copyright header.
