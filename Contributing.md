@@ -1,6 +1,7 @@
 [branching-model]:https://nvie.com/posts/a-successful-git-branching-model/
 [class-structure]:https://github.com/honiism/lemi-bot/wiki/Contributing#-class-structure-guide
 [a-modifiers-structure]:https://github.com/honiism/lemi-bot/wiki/Contributing#-access-modifiers
+[code-style]:https://github.com/honiism/lemi-bot/wiki/Contributing#-code-style-examples
 
 # 🌺 Changes Guidelines
 <img align="right" src="https://github.com/honiism/lemi-bot/blob/assets/assets/LemiSleep.png" height="auto" width="200">
@@ -8,7 +9,7 @@
 These are a few rules to follow while making changes to Lemi.
 - 🍙 Follow the code style used all over Lemi.
     - You are more than welcome to suggest improvements to the code style by contacting honiism#8022 on discord.
-    - Here are a few examples!
+    - Here are a few [examples][code-style]!
 - 🍰 Follow the [project structure guide][branching-model] and the [class structure guide][class-structure].
 - 🎀 Keep related changes to the same commit and have a clear caption of it.
 
