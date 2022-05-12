@@ -25,9 +25,9 @@ This is the class structure you should follow in a logical order.
 There are a few access modifiers in Java which are `public`, `private`, and `protected`. They help keep members inaccessible.
 
 When using them, this is the suggested logical order you should follow.
-1. Public members.
-2. Protected members.
-3. Private members.
+1. `Public` members.
+2. `Protected` members.
+3. `Private` members.
 4. Package private members (no access modifiers).
 
 In addition,
